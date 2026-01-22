@@ -581,67 +581,7 @@ features.forEach((feature) => {
 });
 
 
-        // Handle Question Submission
-        // document.getElementById('question-form').addEventListener('submit', async function (e) {
-        //     e.preventDefault();
-        //     const question = document.getElementById('question').value.trim();
-        //     const language = document.getElementById('language').value;
-    
-        //     if (!question) {
-        //         alert('Please enter a question before submitting.');
-        //         return;
-        //     }
-    
-        //     try {
-        //         const response = await fetch('/process_question', {
-        //             method: 'POST',
-        //             headers: {
-        //                 'Content-Type': 'application/json',
-        //             },
-        //             body: JSON.stringify({ question, language }),
-        //         });
-    
-        //         if (response.ok) {
-        //             const result = await response.json();
-        //             document.getElementById('response-text').innerHTML = result.text || 'No response text available.';
-    
-        //             const audioSource = document.getElementById('response-audio').querySelector('source');
-        //             if (result.audio) {
-        //                 audioSource.src = result.audio;
-        //                 document.getElementById('response-audio').load();
-        //                 document.getElementById('response-audio').play();
-        //             } else {
-        //                 audioSource.src = '';
-        //                 console.warn('No audio response available.');
-        //             }
-        //         } else {
-        //             alert('Failed to get a response. Please try again.');
-        //         }
-        //     } catch (error) {
-        //         console.error('Error processing question:', error);
-        //         alert('An error occurred while processing your question.');
-        //     }
-        // });
-        // Handle Voice Input
-    //     document.getElementById('recognize-speech-btn').addEventListener('click', async function () {
-    //         try {
-    //             const response = await fetch('/recognize_speech', {
-    //                 method: 'POST',
-    //             });
-
-    //             if (response.ok) {
-    //                 const result = await response.json();
-    //                 document.getElementById('question').value = result.transcription || '';
-    //             } else {
-    //                 alert('Failed to recognize speech. Please try again.');
-    //             }
-    //         } catch (error) {
-    //             console.error('Error recognizing speech:', error);
-    //             alert('An error occurred while recognizing speech.');
-    //         }
-    //     });
-    // 
-    // Handle Question Submission
+       
 document.getElementById('question-form').addEventListener('submit', async function (e) {
     e.preventDefault();
     const question = document.getElementById('question').value.trim();
